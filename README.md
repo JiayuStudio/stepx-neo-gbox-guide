@@ -36,3 +36,9 @@ GBox 使用 [官网安装包](https://www.gboxlab.com/)，Release 提供离线�
 ## 反馈
 
 反馈时填写设备型号、系统版本、GBox 版本、操作步骤与错误文字。见 [反馈模板](docs/反馈模板.md)。
+
+## 后续版本许可 / License for future releases
+
+自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
+
+Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
