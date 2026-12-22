@@ -1,11 +1,7 @@
 # STEPX Neo 免 ROOT 使用 Google Play：GBox 手机操作教程
 
-> [!IMPORTANT]
-> **许可更新｜MIT + No Claude（MITNC-1.0）**
->
-> JIAYU STUDIO 对本项目自有且有权重新授权的内容采用 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) 作为重新发行的许可，范围包括经核实后重新发布的历史版本，不只限于今后开发的版本。请以每份发行包随附的许可文件为准。已依法取得的旧版副本仍适用取得时的许可，第三方组件继续适用各自的许可。
->
-> **Licensing update:** MITNC-1.0 applies to newly issued copies of eligible JIAYU STUDIO material, including historical versions when reissued with the new license. This notice does not revoke existing grants or change third-party licenses.
+> **许可｜MIT License**
+> 本仓库 JIAYU STUDIO 原创教程与脚本采用 [标准 MIT 许可](LICENSE)。第三方软件、截图及商标保留各自原有权利。
 
 适用于希望在 STEPX Neo 上登录 Google 账号、通过 Play 商店安装应用的用户。使用 **GBox 容器**，操作步骤在手机上完成，不要求电脑、USB 调试、ROOT、Bootloader 解锁或刷机。
 
